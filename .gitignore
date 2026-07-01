@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+*.egg-info/
+
+# secrets
+.env
+
+# generated vector store and raw source PDFs (large/binary — keep repo light)
+chroma_db/
+data/raw_pdfs/*.pdf
